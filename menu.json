@@ -1,0 +1,100 @@
+{
+  "headline": "EAGLE STREAMING",
+  "menu": [
+    {
+      "icon": "live-tv",
+      "label": "TV AO VIVO",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:live-tv",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "Canais autorizados",
+            "action": "message:Adicione aqui somente links de canais que você tem autorização para distribuir."
+          }
+        ]
+      }
+    },
+    {
+      "icon": "movie",
+      "label": "FILMES",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "Biblioteca de filmes",
+            "action": "message:Esta seção está pronta para receber conteúdos licenciados."
+          }
+        ]
+      }
+    },
+    {
+      "icon": "tv",
+      "label": "SÉRIES",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:tv",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "Biblioteca de séries",
+            "action": "message:Esta seção está pronta para receber conteúdos licenciados."
+          }
+        ]
+      }
+    },
+    {
+      "icon": "trophy",
+      "label": "ESPORTES",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:trophy",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "Eventos esportivos autorizados",
+            "action": "message:Adicione transmissões esportivas que você tenha autorização para distribuir."
+          }
+        ]
+      }
+    },
+    {
+      "icon": "info",
+      "label": "SOBRE A EAGLE",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:info",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "EAGLE STREAMING — CASA DO STREAMING",
+            "action": "message:Bem-vindo à EAGLE STREAMING!"
+          }
+        ]
+      }
+    }
+  ]
+}
